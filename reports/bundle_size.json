@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-12-14T01:18:30",
+  "platform": "linux",
+  "python": "3.11.2",
+  "bundle": "/tmp/arena/tenants/05093a01-1830-40b6-97d0-16516425faaa/sessions/f744f4ad-1d4b-52e2-be61-343b31e9dab4/workspace/repo/dist/AnomalyDetector",
+  "size_mb": 196.5,
+  "limit_mb": 300.0,
+  "size_ok": true,
+  "torch_included": false,
+  "torch_files": [],
+  "smoke": {
+    "ok": true,
+    "url": "http://127.0.0.1:57775",
+    "health": {
+      "app": "anomaly-detector",
+      "data_loaded": true,
+      "full_cycle": false,
+      "labeled": true,
+      "mode": "light",
+      "model_available": true,
+      "source": "telemetry.csv",
+      "status": "ok",
+      "version": "1.0.0"
+    },
+    "index_ok": true
+  }
+}
